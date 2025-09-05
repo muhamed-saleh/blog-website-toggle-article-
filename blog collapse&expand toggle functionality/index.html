@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة تقنية بسيطة</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background-color: #2c3e50 !important;
+        }
+        
+        .hero {
+            background-color: #34495e;
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .article-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .article-header {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .article-content {
+            padding: 15px;
+        }
+        
+        .toggle-btn {
+            background: none;
+            border: none;
+            color: #007bff;
+            cursor: pointer;
+        }
+        
+        .toggle-btn:hover {
+            text-decoration: underline;
+        }
+        
+        .article-full {
+            background-color: #f8f9fa;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">مدونة تقنية</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#articles">المقالات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">حول</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container text-center">
+            <h1>مرحباً بك في مدونتنا التقنية</h1>
+            <p class="lead">مقالات بسيطة حول التكنولوجيا والبرمجة</p>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">المقالات</h2>
+            
+            <!-- Article 1 -->
+            <div class="article-card">
+                <div class="article-header d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">مقدمة في الذكاء الاصطناعي</h5>
+                    <button class="toggle-btn" onclick="toggleArticle('article1')">
+                        <span id="btn1">عرض المزيد</span>
+                    </button>
+                </div>
+                <div class="article-content">
+                    <p class="text-muted">نشر في: 15 أغسطس 2024</p>
+                    <p>الذكاء الاصطناعي هو مجال متنامي في التكنولوجيا يهدف إلى محاكاة الذكاء البشري...</p>
+                    
+                    <div id="article1" class="collapse">
+                        <div class="article-full">
+                            <p>الذكاء الاصطناعي أصبح جزءاً مهماً من حياتنا اليومية. نراه في محركات البحث، التطبيقات الذكية، والسيارات ذاتية القيادة.</p>
+                            
+                            <p>هناك أنواع مختلفة من الذكاء الاصطناعي:</p>
+                            <ul>
+                                <li>التعلم الآلي (Machine Learning)</li>
+                                <li>التعلم العميق (Deep Learning)</li>
+                                <li>معالجة اللغات الطبيعية</li>
+                            </ul>
+                            
+                            <p>المستقبل يحمل إمكانيات كبيرة لهذا المجال، لكن يجب أن نكون حذرين من التحديات الأخلاقية والاجتماعية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Article 2 -->
+            <div class="article-card">
+                <div class="article-header d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">أساسيات تطوير المواقع</h5>
+                    <button class="toggle-btn" onclick="toggleArticle('article2')">
+                        <span id="btn2">عرض المزيد</span>
+                    </button>
+                </div>
+                <div class="article-content">
+                    <p class="text-muted">نشر في: 20 أغسطس 2024</p>
+                    <p>تطوير المواقع يتطلب معرفة بعدة تقنيات أساسية مثل HTML وCSS وJavaScript...</p>
+                    
+                    <div id="article2" class="collapse">
+                        <div class="article-full">
+                            <p>لتعلم تطوير المواقع، تحتاج إلى البدء بالأساسيات:</p>
+                            
+                            <h6>التقنيات الأساسية:</h6>
+                            <ul>
+                                <li><strong>HTML:</strong> لهيكل الصفحة</li>
+                                <li><strong>CSS:</strong> للتصميم والتنسيق</li>
+                                <li><strong>JavaScript:</strong> للتفاعل والحركة</li>
+                            </ul>
+                            
+                            <p>بعد إتقان الأساسيات، يمكنك التطور إلى أطر العمل مثل React أو Vue.js للواجهات الأمامية، وNode.js أو PHP للخلفية.</p>
+                            
+                            <p>النصيحة الأهم: مارس كثيراً وابني مشاريع حقيقية لتطبيق ما تعلمته.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Article 3 -->
+            <div class="article-card">
+                <div class="article-header d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">أمان البيانات الشخصية</h5>
+                    <button class="toggle-btn" onclick="toggleArticle('article3')">
+                        <span id="btn3">عرض المزيد</span>
+                    </button>
+                </div>
+                <div class="article-content">
+                    <p class="text-muted">نشر في: 25 أغسطس 2024</p>
+                    <p>حماية بياناتك الشخصية أصبحت ضرورة في العصر الرقمي. إليك بعض النصائح المهمة...</p>
+                    
+                    <div id="article3" class="collapse">
+                        <div class="article-full">
+                            <p>في عالم اليوم، بياناتك الشخصية قيمة جداً. إليك كيفية حمايتها:</p>
+                            
+                            <h6>نصائح أساسية:</h6>
+                            <ul>
+                                <li>استخدم كلمات مرور قوية ومختلفة لكل حساب</li>
+                                <li>فعّل المصادقة الثنائية حيثما أمكن</li>
+                                <li>كن حذراً من الروابط المشبوهة في الإيميلات</li>
+                                <li>حدّث برامجك وتطبيقاتك بانتظام</li>
+                            </ul>
+                            
+                            <p>تذكر: الوقاية خير من العلاج. استثمر وقتاً قليلاً في تأمين حساباتك لتوفر على نفسك مشاكل كبيرة لاحقاً.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Article 4 -->
+            <div class="article-card">
+                <div class="article-header d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">مقدمة في البرمجة</h5>
+                    <button class="toggle-btn" onclick="toggleArticle('article4')">
+                        <span id="btn4">عرض المزيد</span>
+                    </button>
+                </div>
+                <div class="article-content">
+                    <p class="text-muted">نشر في: 30 أغسطس 2024</p>
+                    <p>البرمجة مهارة مفيدة في عصرنا الحالي. لا تحتاج إلى خلفية تقنية معقدة للبدء...</p>
+                    
+                    <div id="article4" class="collapse">
+                        <div class="article-full">
+                            <p>البرمجة ليست صعبة كما يعتقد البعض. يمكن لأي شخص تعلمها بالصبر والممارسة.</p>
+                            
+                            <h6>لغات برمجة مناسبة للمبتدئين:</h6>
+                            <ul>
+                                <li><strong>Python:</strong> سهلة التعلم ومتعددة الاستخدامات</li>
+                                <li><strong>JavaScript:</strong> لتطوير المواقع</li>
+                                <li><strong>Scratch:</strong> للأطفال والمبتدئين تماماً</li>
+                            </ul>
+                            
+                            <p>ابدأ بمشاريع صغيرة وبسيطة، ثم تدرج إلى مشاريع أكثر تعقيداً. الأهم هو الاستمرار والممارسة اليومية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2>حول المدونة</h2>
+                    <p class="lead">مدونة بسيطة تهدف إلى تقديم محتوى تقني مفيد وسهل الفهم للجميع.</p>
+                    <p>نحن نؤمن بأن التكنولوجيا يجب أن تكون في متناول الجميع، لذلك نحرص على تبسيط المفاهيم المعقدة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2024 مدونة تقنية بسيطة. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        function toggleArticle(articleId) {
+            const article = document.getElementById(articleId);
+            const btn = document.getElementById('btn' + articleId.slice(-1));
+            
+            if (article.classList.contains('show')) {
+                article.classList.remove('show');
+                btn.textContent = 'عرض المزيد';
+            } else {
+                article.classList.add('show');
+                btn.textContent = 'إخفاء';
+            }
+        }
+    </script>
+</body>
+</html>
+
